@@ -7,6 +7,15 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
+		<Rectangle Name="bgRect" Width="576" Height="512" Margin="3,-360,221,-230" >
+			<Rectangle.Fill>
+				<ImageBrush ImageSource="/assets/background-day.png" 
+							TileMode="Tile"
+							/>
+				
+			</Rectangle.Fill>
+		</Rectangle>
 
-    </Grid>
+
+	</Grid>
 </Window>
